@@ -31,7 +31,7 @@ jobs:
             import fs from "node:fs";
             const data = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + "/game-assets.json", "utf8"));
             const names = new Set(data.assets.map(asset => asset.name));
-            for (const file of ["paper-dungeon-windows.zip", "delay-windows.zip", "algee-and-blooms-windows.zip"]) {
+            for (const file of ["turn-last-spin-windows.zip", "paper-dungeon-windows.zip", "delay-windows.zip", "algee-and-blooms-windows.zip"]) {
               if (!names.has(file)) throw new Error("请先将游戏包上传到标签为 games 的 Release：" + file);
             }
           '

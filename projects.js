@@ -3,7 +3,31 @@ window.PORTFOLIO = {
   downloadBase: './downloads/',
   projects: [
     {
-      id: 'dungeon', number: '01', title: '纸上地牢', en: 'PAPER DUNGEON', category: 'roguelike', type: '卡牌肉鸽 / 随机地牢',
+      id: 'turn', number: '01', title: 'TURN: Last Spin', en: 'TURN / GAME JAM', category: 'party', jam: true, type: 'Game Jam / 多人博弈',
+      cover: './assets/turn/menu.png', coverAlt: 'TURN 主菜单与红色轮盘指针', file: 'turn-last-spin-windows.zip', size: '56.9 MiB',
+      tags: ['Game Jam', '多人博弈', '卡牌'],
+      headline: '同时出牌，改变轮盘的落点',
+      intro: '一款 2～12 人的轮盘博弈游戏。大家同时暗出「+1」「−1」或跳过，亮牌后才知道指针会停在谁面前。',
+      role: '玩法设计、部分 UI 设计',
+      facts: [['我的分工', '玩法设计、部分 UI 设计'], ['项目', '团队 Game Jam'], ['引擎', 'Godot']],
+      loop: ['随机确定起点', '同时选择行动', '亮牌合计位移', '结算指针落点'],
+      notes: [
+        {title: '经典裁决', text: '被指针指中会失去一点生命，生命归零就离席。最后留在桌上的玩家获胜。'},
+        {title: '贪婪金库', text: '被指中时筹码清零，玩家仍可继续。筹码可以用来购买特殊牌。有人攒到 1000 筹码时，按余额排名。'}
+      ],
+      gallery: [
+        {src:'./assets/turn/greed.png',caption:'贪婪金库 · 出牌与筹码'},
+        {src:'./assets/turn/classic.png',caption:'经典裁决 · 出牌阶段'},
+        {src:'./assets/turn/result.png',caption:'亮牌与轮盘结算'},
+        {src:'./assets/turn/shop.png',caption:'暗市商店 · 特殊牌'},
+        {src:'./assets/turn/setup.png',caption:'本地对局配置'},
+        {src:'./assets/turn/menu.png',caption:'主菜单 · 模式选择'}
+      ],
+      controls: [],
+      playNote: '完整解压后运行 TURN_Last_Spin_Win64.exe。选择单机模式即可与电脑对局。'
+    },
+    {
+      id: 'dungeon', number: '02', title: '纸上地牢', en: 'PAPER DUNGEON', category: 'roguelike', type: '卡牌肉鸽 / 随机地牢',
       cover: './assets/dungeon-cover.jpg', coverAlt: '纸上地牢手绘风格宣传封面', coverNote: '宣传封面', file: 'paper-dungeon-windows.zip', size: '102.2 MiB',
       tags: ['卡牌连携', '随机探索', '肉鸽'],
       headline: '手牌换位、连携与随机地牢',
@@ -21,7 +45,7 @@ window.PORTFOLIO = {
       playNote: '完整解压后运行“纸上地牢.exe”。请保持同名 PCK 文件与 EXE 在同一目录。当前版本不提供局内进度存档。'
     },
     {
-      id: 'delay', number: '02', title: 'DELAY', en: '2D PLATFORM PUZZLE', category: 'puzzle', type: '2D 横版 / 时空解谜',
+      id: 'delay', number: '03', title: 'DELAY', en: '2D PLATFORM PUZZLE', category: 'puzzle', type: '2D 横版 / 时空解谜',
       cover: './assets/delay-village.png', coverAlt: 'DELAY 的像素村庄和空中方块机关', coverNote: '开发画面', file: 'delay-windows.zip', size: '58.9 MiB',
       tags: ['延迟施力', '机关传导', '关卡工具', '解谜'],
       headline: '先储存方向力，再用装置释放',
@@ -39,7 +63,7 @@ window.PORTFOLIO = {
       playNote: '解压后运行 DELAY.exe。具体按键以游戏内教程和设置页为准；项目包含按键重映射与中英双语设置。'
     },
     {
-      id: 'algee', number: '03', title: '阿吉与花海', en: 'ALGEE & BLOOMS', category: 'puzzle', type: 'GameJam / 2D 网格解谜',
+      id: 'algee', jam: true, number: '04', title: '阿吉与花海', en: 'ALGEE & BLOOMS', category: 'puzzle', type: 'Game Jam / 2D 网格解谜',
       cover: './assets/algee-cover.png', coverAlt: '阿吉与查理在星空花海中的游戏封面', coverNote: '主菜单美术', file: 'algee-and-blooms-windows.zip', size: '42.6 MiB',
       tags: ['Grow 主题', '路径规划', '关卡教学', '解谜'],
       headline: '在有限身长内规划到蓝花的路线',
